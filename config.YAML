@@ -1,24 +1,25 @@
 projects:
-  - project_code: "25-08642-000"
+  - project_code: "19-07202-006"
+    project_name: "City of Bellevue Utilities - Environmental Monitoring"
     forms:
-      - form_name: "Sampling Field Form 1.0"
-    sharepoint_site: "https://herrerainc.sharepoint.com/teams/h-25-08642-000"
-    sharepoint_folder: "Project-Files/Data/Field_Notes"
+      - form_name: "Bellevue EMP - Routine Visit"
+    sharepoint_site: "https://herrerainc.sharepoint.com/teams/m-24-08491-000"
+    sharepoint_folder: "Project-Files/WildNoteForms"
     start_date: "2026-01-01"
 
-  - project_code: "22-07790-000"
-    project_name: "AquaShield Aqua-Ponic TAPE"
-    forms:
-      - form_name: "AquaShield Aqua-Ponic TAPE Project"
-    sharepoint_site: "https://herrerainc.sharepoint.com/teams/m-22-07790-000"
-    sharepoint_folder: "Project-Files/Data-Calcs/Field_Notes"
-    start_date: "2026-01-01"
+  # - project_code: "22-07790-000"
+  #   project_name: "AquaShield Aqua-Ponic TAPE"
+  #   forms:
+  #     - form_name: "AquaShield Aqua-Ponic TAPE Project"
+  #   sharepoint_site: "https://herrerainc.sharepoint.com/teams/m-22-07790-000"
+  #   sharepoint_folder: "Project-Files/Data-Calcs/Field_Notes"
+  #   start_date: "2026-01-01"
     
-  - project_code: "17-06530-046"
-    forms:
-      - form_name: "120-UIC"
-      - form_name: "23-FAT"
-      - form_name: "87-PIT"
-    sharepoint_site: "https://herrerainc.sharepoint.com/teams/m-17-06530-046"
-    sharepoint_folder: "Project-Files/Data-Calcs/Field_Notes"
-    start_date: "2025-10-01"
+  # - project_code: "17-06530-046"
+  #   forms:
+  #     - form_name: "120-UIC"
+  #     - form_name: "23-FAT"
+  #     - form_name: "87-PIT"
+  #   sharepoint_site: "https://herrerainc.sharepoint.com/teams/m-17-06530-046"
+  #   sharepoint_folder: "Project-Files/Data-Calcs/Field_Notes"
+  #   start_date: "2025-10-01"

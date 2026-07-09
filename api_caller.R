@@ -251,10 +251,12 @@ pull_project <- function(proj, projects, sp_token) {
       ) %>%
       select(-survey_status) %>%
       arrange(date) %>%
-      filter(is.na(visit_type) | visit_type != "") %>%
+      # no need for visit type for Bellevue
+      #filter(is.na(visit_type) | visit_type != "") %>%
       filter(is.null(proj$start_date) | is.na(date) | date >= as.Date(proj$start_date))
     
     # Flatten photos
+    if(length(all_features$photos)>0){
     photos_df <- bind_rows(lapply(all_features, `[[`, "photos")) %>%
       .$properties %>%
       mutate(
@@ -263,7 +265,7 @@ pull_project <- function(proj, projects, sp_token) {
         date       = as.Date(date)
       ) %>%
       filter(is.null(proj$start_date) | is.na(date) | date >= as.Date(proj$start_date))
-    
+    } else {photos_df=data.frame()}
     safe_form_name <- gsub("[^a-zA-Z0-9_-]", "_", form_config$form_name)
     sp_folder      <- paste0(proj$sharepoint_folder, "/", safe_form_name)
     
